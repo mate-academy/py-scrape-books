@@ -7,7 +7,11 @@ from dataclasses import dataclass
 
 
 @dataclass
-class ScrapBooksItem:
-    # define the fields for your item here like:
-    # name: str | None = None
-    pass
+class BookItem:
+    title: str
+    price: float
+    amount_in_stock: int
+    rating: int | None
+    category: str
+    description: str
+    upc: str
