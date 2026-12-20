@@ -62,5 +62,5 @@ class BooksSpider(scrapy.Spider):
     @staticmethod
     def _get_product_info(response: Response, name: str) -> SelectorList:
         return response.xpath(
-            f"//th[text()='{name}']/following-sibling::td/text()"
+            "//th[text()=$name]/following-sibling::td/text()", name=name
         )
